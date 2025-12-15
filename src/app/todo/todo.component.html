@@ -1,0 +1,20 @@
+ <!-- <h3>Todo</h3>
+    <input #t /><button (click)="add(t.value)">Add</button>
+    <ul><li *ngFor="let i of todos">{{i}}</li></ul> -->
+
+
+    <h3>Todo</h3>
+<div class="todo-input">
+  <input [(ngModel)]="newTask" placeholder="Add a new task" />
+  <button (click)="add()">Add</button>
+</div>
+
+<ul>
+  <li *ngFor="let todo of todos">
+    <span>{{ todo.task }}</span>
+    <div class="actions">
+      <button (click)="edit(todo)">✎</button>
+      <button (click)="remove(todo.id)">✖</button>
+    </div>
+  </li>
+</ul>

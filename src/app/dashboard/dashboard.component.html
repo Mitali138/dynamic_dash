@@ -1,0 +1,25 @@
+<div class="toolbar">
+  <button (click)="addWidget('todo')">Add Todo</button>
+  <button (click)="addWidget('weather')">Add Weather</button>
+  <button (click)="addWidget('chart')">Add Chart</button>
+  <button (click)="addWidget('notes')">Add Notes</button>
+</div>
+
+<div
+  cdkDropList
+  (cdkDropListDropped)="save()"
+  class="dashboard"
+>
+  <div
+    class="widget"
+    *ngFor="let widget of widgets"
+    cdkDrag
+  >
+    <button class="close" (click)="removeWidget(widget.id)">✖</button>
+
+    <app-todo *ngIf="widget.type === 'todo'"></app-todo>
+    <app-widget-weather *ngIf="widget.type === 'weather'"></app-widget-weather>
+    <app-chart-widget *ngIf="widget.type === 'chart'"></app-chart-widget>
+    <app-notes-widget *ngIf="widget.type === 'notes'"></app-notes-widget>
+  </div>
+</div>

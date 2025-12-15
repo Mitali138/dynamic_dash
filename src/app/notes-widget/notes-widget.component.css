@@ -1,0 +1,27 @@
+.notes-widget {
+  background: #fffacd;
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 200px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.notes-widget h3 {
+  margin-bottom: 10px;
+  color: #ff8c00;
+}
+
+.notes-widget textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 1em;
+  background: #fff8dc;
+  outline: none;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}

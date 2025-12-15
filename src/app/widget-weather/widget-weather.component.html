@@ -1,0 +1,11 @@
+<div class="weather-widget">
+  <h3>Weather</h3>
+
+  <div *ngIf="loading">Loading weather data...</div>
+
+  <ul *ngIf="!loading">
+    <li *ngFor="let weather of weatherList">
+      {{ weather.city }}: {{ weather.temperature }}°C
+    </li>
+  </ul>
+</div>

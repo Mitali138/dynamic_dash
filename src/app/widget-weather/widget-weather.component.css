@@ -1,0 +1,23 @@
+.weather-widget {
+  background: #f0f8ff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.weather-widget h3 {
+  margin-bottom: 10px;
+  color: #0077b6;
+}
+
+.weather-widget ul {
+  list-style: none;
+  padding: 0;
+}
+
+.weather-widget li {
+  font-size: 1.1em;
+  margin: 5px 0;
+  font-weight: bold;
+}
